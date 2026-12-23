@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"c4905d51735a6c9e","x":340,"y":60,"width":240,"height":180,"type":"text","text":"feelings can conflict with reason, but can also be it's greatest co-partner, very unstable one, sometimes a Phil Jackson, sometimes a Jerry Krause."},
+		{"id":"70087924bb694ffd","x":267,"y":373,"width":333,"height":127,"type":"text","text":"but isnt also reasoning steered by a feeling? isn't everything steered by feelings? you need to feel a certain way, to feel the need to reason"},
+		{"id":"e7e214e0759624e5","x":780,"y":150,"width":322,"height":122,"type":"text","text":"all we are, is just a collection of **feelings**, which we sort out and turn the slider of volume up and down, as response to our enviroment"},
+		{"id":"107f456494010000","x":1230,"y":8,"width":290,"height":264,"type":"text","text":"Maybe it is in this process of feelings clashing with rationale, that we develop to see these patterns and analyze them with our moral framework, to determine whether or not our feelings were a good or a bad thing?"},
+		{"id":"cc6c13c4fcded1b7","x":951,"y":504,"width":329,"height":136,"type":"text","text":"one should reason in accordance with ones understanding of right and wrong, or else it creates inner conflict and dissonance\n"},
+		{"id":"26f285e882f68ee0","type":"text","text":"**I have feelings**, I have agency, reasons move me, my riverbed shifts, so does everyone else's. \n\n","x":-300,"y":180,"width":301,"height":120},
+		{"id":"724b6190485d1c49","x":-700,"y":484,"width":265,"height":88,"type":"text","text":"feelings as basis for moral framework? reasoning therefore relies on feelings?\n"},
+		{"id":"8dc94d8d72da33c5","x":-1280,"y":259,"width":269,"height":178,"type":"text","text":"emotivism? emotivism comes out of hinge epistemology? hinges applied in moral philosophy function similar to emotivism?\n"},
+		{"id":"7355cba6589915f4","x":-954,"y":-160,"width":334,"height":91,"type":"text","text":"feeling the need to be reasonable, and feelings that arent reasonable, clash\n"},
+		{"id":"979ca452161afd0e","x":-2640,"y":100,"width":385,"height":50,"type":"text","text":"Personal life\n"},
+		{"id":"99b94c6e3d7abff7","x":-2962,"y":348,"width":322,"height":89,"type":"text","text":"feeling like i cant fully be myself in my current enviroment and culture"},
+		{"id":"542f2afe7035dc36","x":-3237,"y":594,"width":275,"height":126,"type":"text","text":"online i can, though with limitations when it comes to real physical interaction\n"},
+		{"id":"47e0f23e88cc153c","x":-2649,"y":585,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[
+		{"id":"ae8ac8f8ab870a7a","fromNode":"26f285e882f68ee0","fromSide":"right","toNode":"c4905d51735a6c9e","toSide":"left"},
+		{"id":"2983157b6eb919f0","fromNode":"c4905d51735a6c9e","fromSide":"bottom","toNode":"70087924bb694ffd","toSide":"top"},
+		{"id":"3855a41741f1eefd","fromNode":"70087924bb694ffd","fromSide":"bottom","toNode":"e7e214e0759624e5","toSide":"bottom"},
+		{"id":"5404adaee68eaa6c","fromNode":"e7e214e0759624e5","fromSide":"top","toNode":"26f285e882f68ee0","toSide":"top"},
+		{"id":"13a73cfa042f1a8c","fromNode":"e7e214e0759624e5","fromSide":"right","toNode":"107f456494010000","toSide":"left"},
+		{"id":"84524487b521489d","fromNode":"107f456494010000","fromSide":"bottom","toNode":"cc6c13c4fcded1b7","toSide":"top"},
+		{"id":"33593a0c374eb780","fromNode":"cc6c13c4fcded1b7","fromSide":"bottom","toNode":"26f285e882f68ee0","toSide":"bottom"},
+		{"id":"dae58335e0726ebe","fromNode":"26f285e882f68ee0","fromSide":"left","toNode":"724b6190485d1c49","toSide":"right"},
+		{"id":"f330afcb062f2a36","fromNode":"724b6190485d1c49","fromSide":"bottom","toNode":"cc6c13c4fcded1b7","toSide":"right"},
+		{"id":"0410419989d81e95","fromNode":"724b6190485d1c49","fromSide":"top","toNode":"107f456494010000","toSide":"top"},
+		{"id":"bf3881566b65e6c5","fromNode":"724b6190485d1c49","fromSide":"left","toNode":"8dc94d8d72da33c5","toSide":"right"},
+		{"id":"067611061df831c4","fromNode":"8dc94d8d72da33c5","fromSide":"top","toNode":"7355cba6589915f4","toSide":"bottom"},
+		{"id":"3ef994bd98d4e5f3","fromNode":"7355cba6589915f4","fromSide":"top","toNode":"107f456494010000","toSide":"left"},
+		{"id":"2f7868af5b26458d","fromNode":"979ca452161afd0e","fromSide":"bottom","toNode":"99b94c6e3d7abff7","toSide":"top"},
+		{"id":"ac42f494f9e6028c","fromNode":"99b94c6e3d7abff7","fromSide":"bottom","toNode":"542f2afe7035dc36","toSide":"top"},
+		{"id":"ffe58d93ca8f3b08","fromNode":"99b94c6e3d7abff7","fromSide":"bottom","toNode":"47e0f23e88cc153c","toSide":"top"}
+	]
+}
