@@ -1,3 +1,7 @@
+---
+audio: ✍️ Writing/💡personal notes on philosophy/mind-map-export-22d32400.mp3
+audio_hash: 22d3240041234f62958e639261814863a6bffcbf419a81553844a9c8670b5a5e
+---
 # Mind Map Export — Personal Notes on Philosophy
 
 > Exported from an Obsidian Canvas mind map. All node text below is **verbatim** — nothing reworded, nothing added, nothing left out. 36 nodes (2 intentionally blank), 54 connections.
