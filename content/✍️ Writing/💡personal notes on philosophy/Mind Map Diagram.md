@@ -1,3 +1,7 @@
+---
+audio: ✍️ Writing/💡personal notes on philosophy/mind-map-diagram-8c261cab.mp3
+audio_hash: 8c261cabd68d1ecb403ee1d9b994a4e8aa4a1a8afbc334daeccbefde692699b9
+---
 # Mind Map — Structure Diagram
 
 Visual structure of the canvas `Untitled.canvas`. Node IDs match [[Mind Map Export]], which holds the full verbatim text of every node. Labels here are shortened to keep the diagram readable — **use the export file for exact wording.**
